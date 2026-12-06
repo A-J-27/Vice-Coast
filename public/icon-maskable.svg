@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131a2e" />
+      <stop offset="52%" stop-color="#3b1d45" />
+      <stop offset="100%" stop-color="#ff4d6d" />
+    </linearGradient>
+    <linearGradient id="sunM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4c4" />
+      <stop offset="55%" stop-color="#ffb347" />
+      <stop offset="100%" stop-color="#ff4d6d" />
+    </linearGradient>
+    <linearGradient id="aquaM" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2dd4bf" />
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed background for Android maskable safe zone (14% inset on artwork) -->
+  <rect width="512" height="512" fill="url(#bgM)" />
+  <g transform="translate(51.2, 51.2) scale(0.8)">
+    <circle cx="256" cy="214" r="126" fill="url(#sunM)" />
+    <rect x="116" y="246" width="280" height="10" fill="#291736" opacity="0.65" />
+    <rect x="124" y="268" width="264" height="12" fill="#291736" opacity="0.78" />
+    <rect x="138" y="292" width="236" height="14" fill="#291736" opacity="0.88" />
+    <path d="M336 355 C330 296 342 242 358 198 C334 204 312 218 294 238 C312 204 336 184 364 184 C348 162 322 148 296 156 C326 138 360 142 380 166 C396 148 420 146 440 160 C418 164 398 176 386 194 C406 194 424 208 434 228 C412 216 392 212 374 214 C360 254 352 302 356 355 Z" fill="#101524" />
+    <rect x="76" y="340" width="360" height="10" rx="5" fill="url(#aquaM)" />
+    <text x="256" y="432" text-anchor="middle" fill="#ffffff" stroke="#0d111d" stroke-width="10" paint-order="stroke fill" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-style="italic" font-size="90" letter-spacing="4">VICE</text>
+  </g>
+</svg>

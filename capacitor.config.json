@@ -1,0 +1,18 @@
+{
+  "appId": "com.ashishanand.vicecoast",
+  "appName": "Vice Coast",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "capacitor"
+  },
+  "android": {
+    "backgroundColor": "#0e111a",
+    "allowMixedContent": false
+  },
+  "ios": {
+    "backgroundColor": "#0e111a",
+    "contentInset": "never"
+  }
+}

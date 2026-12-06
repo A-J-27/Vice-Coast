@@ -1,0 +1,6 @@
+{
+  "name": "Vice Coast",
+  "description": "Sun-drenched 3D open-world driving and mission game inspired by Vice City, built for Mac, Windows, tablets, and mobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
