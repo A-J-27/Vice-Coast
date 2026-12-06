@@ -7,6 +7,9 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   const basePath = process.env.VITE_BASE_PATH || '/';
+  // PWA identity must live under the deployed base path (e.g. /Vice-Coast/ on GitHub Pages),
+  // otherwise the installed app opens the domain root and 404s.
+  const appBase = basePath.endsWith('/') ? basePath : `${basePath}/`;
 
   return {
     base: basePath,
@@ -23,7 +26,7 @@ export default defineConfig(() => {
           'pwa-maskable-512x512.png',
         ],
         manifest: {
-          id: '/',
+          id: appBase,
           name: 'Vice Coast — Sunset Syndicate',
           short_name: 'Vice Coast',
           description:
@@ -32,8 +35,8 @@ export default defineConfig(() => {
           background_color: '#0e111a',
           display: 'standalone',
           orientation: 'any',
-          start_url: '/',
-          scope: '/',
+          start_url: appBase,
+          scope: appBase,
           categories: ['games', 'action', 'racing'],
           icons: [
             {

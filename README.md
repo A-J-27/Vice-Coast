@@ -1,5 +1,7 @@
 # Vice Coast — Sunset Syndicate
 
+**Play now: <https://a-j-27.github.io/Vice-Coast/>** — free, no install, works on desktop, tablet, and phone. Installable as an offline-capable app.
+
 An open-world 3D coastal driving and on-foot mission game built for **Mac, Windows, Android, iOS, and Tablets**.
 
 - **Developer**: Ashish Anand (`ashishanand1388@gmail.com`)
@@ -8,11 +10,16 @@ An open-world 3D coastal driving and on-foot mission game built for **Mac, Windo
 
 ---
 
-## 1. Upload to GitHub & Share a Playable Link Anywhere
+## 1. Play the live build
 
-1. Download or export this project folder to your computer.
-2. Create a new public repository on GitHub (for example `vice-coast`).
-3. Run these commands inside the project folder:
+The game auto-deploys from `main` via `.github/workflows/deploy.yml` to GitHub Pages:
+
+**<https://a-j-27.github.io/Vice-Coast/>**
+
+Push to `main` to publish an update. To deploy a fresh copy of this project to your own account:
+
+1. Create a new public repository on GitHub (for example `vice-coast`).
+2. Run these commands inside the project folder:
 
 ```bash
 git init
@@ -23,10 +30,10 @@ git remote add origin https://github.com/<YOUR-USERNAME>/vice-coast.git
 git push -u origin main
 ```
 
-4. In your GitHub repository, open **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
-5. The included `.github/workflows/deploy.yml` workflow will automatically build and publish your game to:
-   `https://<YOUR-USERNAME>.github.io/vice-coast/`
-6. Share that URL anywhere — players on Mac, Windows, Android, iPhone, and iPad can play immediately or install it to their home screen as an offline-capable app.
+3. In your GitHub repository, open **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+4. The workflow builds, runs the game-logic tests, and publishes to
+   `https://<YOUR-USERNAME>.github.io/<REPO-NAME>/`.
+5. Share that URL anywhere — players on Mac, Windows, Android, iPhone, and iPad can play immediately or install it to their home screen as an offline-capable app.
 
 ---
 
